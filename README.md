@@ -87,7 +87,7 @@ A structured collection of web development concepts, notes, and practical knowle
 
 - 🔑 [SSH](devops/ssh.md)
 - 🔐 [Environment Variables](devops/env.md)
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="16"/>  [Amazon EC2](devops/amazonec2.md)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" width="16"/> [Amazon EC2](devops/amazonec2.md)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="16"/> [Nginx](devops/nginx.md)
 
 ---
@@ -112,7 +112,7 @@ A structured collection of web development concepts, notes, and practical knowle
 - 🛠️ [Development Tools](tools/dev-tools.md)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" width="16"/> [Angular Environment Setup](tools/angular-setup.md)
 - <img src="https://cdn.simpleicons.org/github/ffffff" width="16"/> [SSH Setup for GitHub (Windows)](tools/ssh-setup-github-windows.md)
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="16"/> [SSH Remote Connection (AWS)](tools/ssh-aws-connection.md)    
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" width="16"/> [SSH Remote Connection (AWS)](tools/ssh-aws-connection.md)    
 
 ---
 
