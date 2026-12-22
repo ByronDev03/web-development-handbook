@@ -189,28 +189,23 @@ setItems([...items, nuevoItem]);
 
 ---
 
-## Estado vs Props
-                                 | Característica	Estado (State)           |	Props               |
-|                                | :---:                                   | :---                 |
-|                                | Quién lo controla	El propio componente | El componente padre  |
-                                 | Cambian con el tiempo	Sí	Solo si el padre re-renderiza y pasa nuevas props
-Mutables	Sí, con setState	No, son de solo lectura
-Ejemplo	const [x, setX] = useState(0)	<Hijo nombre={nombre} />
+## Estado vs Props		
+
+|                       | Estado (State)                  | Props                                             | 
+| :---:                 | :---:                           | :---:                                             |
+| Quién lo controla     | El propio componente            | El componente padre                               | 
+| Cambian con el tiempo | Sí                              | Solo si el padre re-renderiza y pasa nuevas props |
+| Mutables              | Sí, con setState                | No, son de solo lectura                           |
+| Ejemplo               | `const [x, setX] = useState(0)` | `<Hijo nombre={nombre} />`                        |
 
 ---
 
 ## ¿Dónde debe vivir el estado?
 Colocar el estado en el componente común más cercano que necesite usar o modificar ese dato.
 
-Estructura del ejemplo:
-          App
-         /   \
-     Header   Main
-             /    \
-          Lista  Detalle
-
-
-Si Lista y Detalle necesitan el mismo estado, levántalo a su padre común (Main).
+<div align="center">
+  <img src="/imgs/react3.avif" width="600" alt="¿Dónde debe vivir el estado?"/>
+</div>
 
 ---
 
