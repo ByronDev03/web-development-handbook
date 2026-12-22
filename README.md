@@ -47,6 +47,8 @@ A structured collection of web development concepts, notes, and practical knowle
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="20"/> [React](frontend/react.md)
     - 🪝 [Hooks](frontend/hooks.md)
     - 🌳 [Virtual DOM](frontend/virtual-dom.md)
+    - 🔄 [Estados](frontend/estados-react.md)
+    - 🖥️ [Renderizado](frontend/renderizado-react.md)
           
 ---
 
