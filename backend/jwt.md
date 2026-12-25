@@ -4,8 +4,6 @@
 Permite autenticar usuarios mediante tokens sin almacenar sesiones.
 </p>
 
----
-
 ## ¿Qué es?
 
 JWT (JSON Web Token) es un estándar abierto (RFC 7519) para transmitir información de forma segura entre cliente y servidor mediante un token firmado digitalmente.
@@ -15,15 +13,11 @@ JWT (JSON Web Token) es un estándar abierto (RFC 7519) para transmitir informac
 - **Estándar abierto** usado por la mayoría de APIs.
 - **Basado en JSON** ligero y fácil de usar.
 
----
-
 ## Estructura de un JWT
 - **Un JWT tiene 3 partes, separadas por puntos( . )**
 <div align="center">
   <img src="/imgs/jwt1.avif" width="600" alt="Estructura de un JWT" />
 </div>
-
----
 
 ## Claims más comunes
 Los claims en JWT (JSON Web Token) son los datos o afirmaciones que se guardan dentro del payload del token. Sirven para transportar información sobre el usuario, el emisor del token, su fecha de expiración y otros datos necesarios para la autenticación y autorización.
@@ -36,14 +30,10 @@ Los claims en JWT (JSON Web Token) son los datos o afirmaciones que se guardan d
 - `role` Bot o permisos
 - `email` Correo del usuario
 
----
-
 ## Flujo de autenticación con JWT
 <div align="center">
   <img src="/imgs/jwt2.avif" width="600" alt="Autenticación con JWT" />
 </div>
-
----
 
 ## Ventajas
 - ✅ Sin almacenamiento de sesiones en el servidor (stateless).
@@ -52,8 +42,6 @@ Los claims en JWT (JSON Web Token) son los datos o afirmaciones que se guardan d
 - ✅ Funciona en múltiples plataformas
 - ✅ Ligero y compacto.
 - ✅ Perfecto para APIs y aplicaciones web/móviles.
-
----
 
 ## Ejemplo en Node.js
 ```Bash
@@ -73,8 +61,6 @@ const token = jwt.sign(
 console.log(token);
 ```
 
----
-
 ## Verificación
 ```Bash
 // Verificar un JWT
@@ -90,8 +76,6 @@ console.log('Token válido:'; decoded);
 }
 ```
 
----
-
 ## JWT vs Sesiones
 | ASPECTO         | JWT                    | Sesiones                    | 
 | :---:           | :---:                  | :---:                       | 
@@ -101,16 +85,12 @@ console.log('Token válido:'; decoded);
 | Rendimiento     | Mejor                  | Menor                       | 
 | Uso típico      | APIs, SPA, Mobile      | Apps tradicionales          |
 
----
-
 ## ¿Dónde se usa?
 - APIs REST y GraphQL
 - Aplicaciones móviles
 - Aplicaciones web SPA (Reacta, Vue, Angular)
 - Microservicios
 - Sistemas de Single Sign-On (SSO)
-
----
 
 ## En resumen
 Autenticación segura, simple y escalable para la web moderna.

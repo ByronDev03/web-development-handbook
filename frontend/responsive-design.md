@@ -4,16 +4,12 @@
 Diseña una sola vez, adapta tu sitio a cualquier dispositivo.
 </p>
 
----
-
 ## ¿Qué es?
 Es una técnica que permite que todo sitio web se vea y funcione bien en cualquier dispositivo: computadoras, tablets y smartphones.
 
 <div align="center">
     <img src="/imgs/responsive-design1.avif" width="600" alt="Dispositivos"/>
 </div>
-
----
 
 ## ¿Cómo funciona?
 Usa CSS para detectar el tamaño de la pantalla y aplicar estilos diferentes según el dispositivo.
@@ -25,8 +21,6 @@ Usa CSS para detectar el tamaño de la pantalla y aplicar estilos diferentes seg
 > [!NOTE]
 > Una experiencia óptima en todos los dispositivos.
 
----
-
 ## 1. Meta Viewport (Esencial)
 Indica al navegador cómo controlar las dimensiones y el escalado de la página en dispositivos móviles.
 ```html
@@ -34,8 +28,6 @@ Indica al navegador cómo controlar las dimensiones y el escalado de la página 
 ```
 > [!NOTE]
 > Siempre se debe incluir esta etiqueta en el `head` de archivo HTML.
-
----
 
 ## 2. Media Queries
 Permiten aplicar estilos CSS según el ancho de la pantalla.
@@ -59,8 +51,6 @@ Permiten aplicar estilos CSS según el ancho de la pantalla.
 > [!NOTE]
 > Puedes usar `min-width`, `max-width` o un rango con `min-width` y `max-width`.
 
----
-
 ## 3. Unidades flexibles
 Se recomienda usar unidades relativas para que los elementos se adapten al tamaño de la pantalla.
 
@@ -75,8 +65,6 @@ Se recomienda usar unidades relativas para que los elementos se adapten al tama�
 .contenedor { width: 90%; margin: 0 auto; }
 .banner { height: 80vh; }
 ```
-
----
 
 ## 4. Ejemplo práctico
 Navegación que cambia según el dispositivo.
@@ -126,16 +114,12 @@ Navegación que cambia según el dispositivo.
 }
 ```
 
----
-
 ## Buenas prácticas
 - ✅ Diseñar mobile-first (empezar por móviles).
 - ✅ Usar breakpoints comunes (576px, 768px, 992px, 1200px).
 - ✅ Usar imágenes y videos fluidos.
 - ✅ Pruebas en diferentes dispositivos y navegadores.
 - ✅ Mantén tu diseño simple y consistente.
-
----
 
 ## Breakpoints comunes
 | Dispositivo        | Ancho de pantalla |
@@ -144,8 +128,6 @@ Navegación que cambia según el dispositivo.
 | Tablet             | 577px - 992px     |
 | Escritorio         | ≥ 993px           |
 | Escritorio Grande  | ≥ 1200px          |
-
----
 
 ## En resumen
 El objetivo del Responsive Design es ofrecer la mejor experiencia de usuario posible, sin importar el dispositivo.
