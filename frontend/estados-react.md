@@ -4,13 +4,9 @@
 El estado (state) permite que tus componentes sean dinámicos e interactivos. Cuando el estado cambia, React vuelve a renderizar el componente y la UI se actualiza automáticamente.
 </p>
 
----
-
 ## ¿Qué es el estado?
 
 Es un objeto que contiene datos que pueden cambiar con el tiempo. Los componentes usan el estado para guardar información que afecta lo que se muestra en la pantalla.
-
----
 
 ## ¿Para qué sirve?
 
@@ -19,15 +15,11 @@ Es un objeto que contiene datos que pueden cambiar con el tiempo. Los componente
 - Controlar formularios, modales, menús, etc.
 - Crear interfaces dinámicas e interactivas.
 
----
-
 ## ¿Cómo funciona?
 
 <div align="center">
   <img src="/imgs/react1.avif" width="600" alt="¿Cómo funciona?" />
 </div>
-
----
 
 ## Reglas importantes
 
@@ -39,8 +31,6 @@ Es un objeto que contiene datos que pueden cambiar con el tiempo. Los componente
 > [!IMPORTANT]
 > **Nunca hagas:** `estado = nuevoValor;`
 > **Siempre usa:** `setEstado(nuevoValor);`
-
----
 
 ## ¿Cómo usar estado?
 
@@ -56,8 +46,6 @@ Es un objeto que contiene datos que pueden cambiar con el tiempo. Los componente
 
 > [!NOTE]
 > Se puede tener múltiples estados en un componente.
-
----
 
 ## Ejemplo básico
 
@@ -84,8 +72,6 @@ function Contador() {
 <div align="center">
   <img src="/imgs/react2.avif" width="600" alt="Ejemplo contador"/>
 </div>
-
----
 
 ## Ejemplos de uso del estado
 
@@ -117,8 +103,6 @@ const [cargando, setCargando] = useState(false);
 const [datos, setDatos] = useState(null);
 ```
 
----
-
 ## Tipos de estado
 
 1. **Estado primitivo**
@@ -137,8 +121,6 @@ const [usuario, setUsuario] = useState({
 });
 ```
 
----
-
 ## Actualizar estado
 
 - Puedes pasar un nuevo valor directamente:
@@ -148,8 +130,6 @@ const [usuario, setUsuario] = useState({
   `setConteo(prev => prev + 1);`
 
   prev es el valor anterior del estado.
-
----
 
 ## Actualizaciones asíncronas
 
@@ -168,8 +148,6 @@ useEffect(() => {
 }, [conteo]);
 ```
 
----
-
 ## No mutar el estado
 
 No modifiques objetos o arrays directamente. Crea una copia y actualiza la copia.
@@ -187,8 +165,6 @@ setUsuario({ ...usuario, nombre: 'Luis' });
 setItems([...items, nuevoItem]);
 ```
 
----
-
 ## Estado vs Props		
 
 |                       | Estado (State)                  | Props                                             | 
@@ -198,16 +174,12 @@ setItems([...items, nuevoItem]);
 | Mutables              | Sí, con setState                | No, son de solo lectura                           |
 | Ejemplo               | `const [x, setX] = useState(0)` | `<Hijo nombre={nombre} />`                        |
 
----
-
 ## ¿Dónde debe vivir el estado?
 Colocar el estado en el componente común más cercano que necesite usar o modificar ese dato.
 
 <div align="center">
   <img src="/imgs/react3.avif" width="600" alt="¿Dónde debe vivir el estado?"/>
 </div>
-
----
 
 ## En resumen
 
