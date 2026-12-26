@@ -18,7 +18,7 @@ Es el proceso mediante el cual React convierte tus componentes y datos en elemen
 ## ¿Cómo funciona?
 
 <div align="center">
-  <img src="/imgs/react4.avif" width="600" alt="¿Cómo funciona?" />
+  <img src="/imgs/react4.avif" width="600" alt="¿Cómo funciona?"/>
 </div>
 
 ## Virtual DOM
@@ -26,15 +26,13 @@ Es el proceso mediante el cual React convierte tus componentes y datos en elemen
 React no manipula el DOM directamente. Trabaja con una representación en memoria (virtual DOM) para decidir qué cambiar.
 
 <div align="center">
-  <img src="/imgs/react5.avif" width="600" alt="Virtual DOM" />
+  <img src="/imgs/react5.avif" width="600" alt="Virtual DOM"/>
 </div>
-
-*Solo actualiza lo que realmente cambió.*
 
 ## Ejemplo visual del Diffing
 
 <div align="center">
-  <img src="/imgs/react5.avif" width="600" alt="Ejemplo visual del Diffing" />
+  <img src="/imgs/react6.avif" width="600" alt="Ejemplo visual del Diffing"/>
 </div>
 
 *React detecta que solo cambió el texto de `<p>`. Actualiza únicamente ese nodo en el DOM.*
@@ -122,36 +120,18 @@ setCount(prev => prev);  // No re-render
 
 En desarrollo, React.StrictMode puede renderizar dos veces para detectar posibles problemas.
 
-**Flujo ilustrado:**
+<div align="center">
+  <img src="/imgs/react7.avif" width="600" alt="Strict Mode"/>
+</div>
 
-```text
-Render 1
-   ↓
-Render 2 (descartado)
-   ↓
-Render real
-```
-
-No afecta la producción, es solo para ayudarte a detectar efectos secundarios no deseados.
+> [!IMPORTANT]
+> No afecta la producción, es solo para ayudarte a detectar efectos secundarios no deseados.
 
 ## Resumen en 1 diagrama
 
-```text
-Cambio de estado o props
-          ↓
-        Render
-      (virtual DOM)
-          ↓
-       Diffing
-    (comparación)
-          ↓
-        Commit
-    (aplica cambios)
-          ↓
-     DOM actualizado
-          ↓
-     El ciclo se repite
-```
+<div align="center">
+  <img src="/imgs/react8.avif" width="600" alt="Resumen en 1 diagrama"/>
+</div>
 
 ## Buenas prácticas
 
@@ -167,4 +147,4 @@ React renderiza tus componentes como funciones de tu estado y props. Luego actua
 
 **MENOS TRABAJO PARA EL DOM, MEJOR RENDIMIENTO PARA TU APP.**
 
-`</>` Entender el renderizado te ayuda a escribir apps más rápidas, predecibles y fáciles de mantener. `</>`
+Entender el renderizado te ayuda a escribir apps más rápidas, predecibles y fáciles de mantener.
