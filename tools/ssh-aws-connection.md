@@ -3,8 +3,6 @@ CONEXIÓN POR SSH A UN SERVIDOR<br>
 REMOTO (AWS)
 </h1>
 
----
-
 #### Usar SSH  nativo de Windows
 
 Windows 11 incluye *OpenSSH Client* por defecto.
@@ -18,7 +16,6 @@ ssh
   <img src="/imgs/ssh.jpg" width="600" alt="ssh" />
 </div>
 
----
 #### ¿Cómo conectarse a AWS?
 
 Supon que tú instancia EC2 tiene:
@@ -59,7 +56,6 @@ ssh -i mi-clave.pem ec2-user@18.222.xx.xx
 > 	- **Debían:** admin
 > 	- **CentOS:** `centos`
 
----
 #### Instalar Nginx en EC2
 
 - **Ejecutar:**
@@ -79,7 +75,6 @@ http://TU-IP-PUBLICA
 ```
 Deberás aparecer la página de bienvenida de Nginx.
 
----
 #### Instalar MySQL en EC2
 
 - **Ejecutar:**
@@ -150,7 +145,6 @@ sudo ss -tulpn | grep 3306
 > En AWS normalmente **NO** debes abrir puerto 3306 al mundo.
 > Solo que tú app Node se conecte localmente.
 
----
 #### Instalar Node.js en EC2
 **No usar `apt install nodejs` directo.**
 - **Usa NodeSource para agregar el repositorio oficial de Node.js:**
@@ -175,7 +169,6 @@ v20.20.x
 10.x.x
 ```
 
----
 #### Instalar PM2 en EC2
 
 - **Ejecutar:**
@@ -199,7 +192,7 @@ Copiarlo y ejecutarlo
 ```Bash
 pm2 save
 ```
----
+
 #### Instalar Docker en EC2
 
 - **Instalar Docker:**
@@ -249,8 +242,3 @@ sudo apt install -y docker-compose
 > ```Bash
 > ssh ec2-user@TU_IP
 > ```
-> 
-
-
-
- 

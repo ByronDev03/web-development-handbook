@@ -9,8 +9,6 @@ Es un sistema de control de versiones distribuido. Permite registrar cambios en 
 - **Seguridad:** Datos respaldados y confiables.
 - **Rendimiento:** Ligero y rápido en operaciones.
 
----
-
 ## Conceptos clave
 - **Repositorios (Repo):** Es el directorio donde Git guarda todo el historial del proyecto.
 - **Commit:** Es una confirmación de cambios. Cada commit tiene un mensaje.
@@ -20,15 +18,11 @@ Es un sistema de control de versiones distribuido. Permite registrar cambios en 
 - **Clone:** Es una copia de un repositorio remoto en una máquina local.
 - **Pull / Push:** Pull: trae cambios del remoto. Push: envía los cambios al remoto.
 
----
-
 ## Flujo de trabajo básico
 1. **Modificar:** Editar archivos en el directorio de trabajo.
 2. **Agregar:** Prepara los cambios para el commit.
 3. **Commit:** Guardar los cambios en el repositorio local.
 4. **Push:** Enviar los cambios al repositorio remoto.
-
----
 
 ## ¿Cómo funciona Git?
 Git guarda la información como una serie de "instantáneas" de los proyectos. Cada vez que se hace un commit, almacena el estado de los archivos.
@@ -40,14 +34,10 @@ Git guarda la información como una serie de "instantáneas" de los proyectos. C
 > [!IMPORTANT]
 > Cada commit tiene un identificador único(SHA) forma un historial que se puede recorrer cuando lo necesites.
 
----
-
 ## Las 3 áreas de Git
 <div align="center">
   <img src="/imgs/areas-git.avif" width="500" alt="¿Cómo funciona Git?" />
 </div>
-
----
 
 ## Comandos básico de Git
 | Comando                        | Descripción                           | 
@@ -66,8 +56,6 @@ Git guarda la información como una serie de "instantáneas" de los proyectos. C
 | `git push origin <rama>`       | Envía los commits al remoto.          | 
 | `git pull origin <rama>`       | Descarga cambios del remoto.          | 
 
----
-
 ## Buenas prácticas
 
 - ✅ Hacer commits pequeños y con mensajes claros.
@@ -75,8 +63,6 @@ Git guarda la información como una serie de "instantáneas" de los proyectos. C
 - ✅ Sincronizar el código con frecuencia (pull & push).
 - ✅ Revisa el código antes de hacer merge.
 - ✅ No subir archivos innecesarios (usar .gitignore).
-
----
 
 ## Archivo .gitignore
 Permite ignorar archivos o carpetas que no deben subirse al repositorio.
@@ -89,8 +75,6 @@ dist/
 .DS_Store
 ```
 
----
-
 ## Ramas (Branches)
 <div align="center">
   <img src="/imgs/branches-git.avif" width="500" alt="¿Cómo funciona Git?" />
@@ -102,8 +86,6 @@ dist/
 - `git checkout <rama>` → Cambia de rama.
 - `git merge <rama>` → Fusiona cambios de otra rama.
 - `git branch -d <rama>` → Elimina una rama (ya fusionadas).
-
----
 
 ## En resumen
 - ⭐ Git registra el historial de cambios del proyecto en el que se esta trabajando.

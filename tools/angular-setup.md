@@ -1,7 +1,5 @@
 <h1 align="center">GUÍA DE INSTALACIÓN DE ANGULAR</h1>
 
----
-
 ## ¿CÓMO INSTALAR *nvm* EN WINDOWS?
 1. **Descargar el instalador**
    - Ve al repositorio oficial: nvm-windows releases (https://github.com/coreybutler/nvm-windows/releases).
@@ -20,8 +18,6 @@
      ```
       
 Si ves un número de versión, está funcionando.
-
----
 
 ## ¿CÓMO INSTALAR Y DESINSTALAR *Node.js* DESDE *nvm* EN WINDOWS?
 **NOTA:**
@@ -87,8 +83,6 @@ Node.js oficial + NVM al mismo tiempo = choques y confusión.
   - Tras un nvm use, cierra y vuelve a abrir la terminal para que tome efecto.
   - Usa siempre las versiones LTS (ej. 22.x) para proyectos estables.
 
----
-
 ## ¿CÓMO INSTALAR ANGULAR PARA WINDOWS?
 1. **Verifica que tienes *Node.js* y *npm* en la terminal (CMD, POWERSHELL o la de VS Code), escribe:** 
    ```Bash
@@ -111,8 +105,6 @@ Node.js oficial + NVM al mismo tiempo = choques y confusión.
    ```Bash
    ng version
    ```
-
----
 
 ## ¿CÓMO CREAR UN PROYECTO DESDE CERO EN ANGULAR PARA WINDOWS?
 1. **Crear un nuevo proyecto**
@@ -146,8 +138,6 @@ Node.js oficial + NVM al mismo tiempo = choques y confusión.
       - **ng serve:** Inicia el servidor, tú abres el navegador.
       - **ng serve -o:** Inicia el servidor y abre el navegador automáticamente.
 
----
-
 ## ¿CÓMO ELIMINAR UN PROYECTO EN ANGULAR PARA WINDOWS?
 1. **Sal de la carpeta del proyecto en la terminal:**
    - ***cd..***
@@ -165,8 +155,6 @@ Node.js oficial + NVM al mismo tiempo = choques y confusión.
      	- **/s:** Significa “delete all subdirectories and files”, o sea borra todo el contenido dentro de la carpeta, incluyendo subcarpetas y archivos.
          Sin /s, solo eliminaría la carpeta si está vacía.
      	- **/q:** Significa quiet mode (modo silencioso): es decir, no pide confirmación. Borra sin preguntar “¿Está seguro? (Y/N)”.
-
----
 
 ## COMANDOS BÁSICOS DE NPM
 - **Ver versión de npm:**

@@ -3,8 +3,6 @@ CONFIGURACIÓN DE SSH PARA GITHUB<br>
 EN WINDOWS 11
 </h1>
 
----
-
 #### 1. Configurar GIT
 ```Bash
   git config --global user.name "Juanito Pérez"
@@ -14,7 +12,7 @@ EN WINDOWS 11
 ```Bash
 git config --global --list
 ```
----
+
 #### 2. Crear nueva llave SSH
 ```Bash
 ssh-keygen -t ed25519 -C "tu_correo@ejemplo.com"
@@ -40,7 +38,6 @@ dir $env:USERPROFILE\.ssh
 ```
 Se verán los archivos
 
----
 #### 3. Iniciar SSH Agent
 1. **Ejecutar Powershell como Admin**
 2. **Habilitar servicio:**
@@ -58,21 +55,18 @@ Se verán los archivos
 Debe decir:
 *Status: Running*
 
----
 #### 4. Agregar llave
 ```Bash
 ssh-add $env:USERPROFILE\.ssh\id_ed25519
 ```
 Pedirá contraseña si es que se creo alguna
 
----
 #### 5. Copiar llave pública 
 ```Bash
 cat $env:USERPROFILE\.ssh\id_ed25519.pub
 ```
 Copiar todo lo que salga
 
----
 #### 6. Agregar en GitHub
 - **Dirigirse a:**
 	- HTTPS://github.com/settings/keys
@@ -87,7 +81,6 @@ Copiar todo lo que salga
 		- Firmar Commits (GPG/SSH signing)
 - Key: ***Pegar la llave pública***
 
----
 #### 7. Probar Conexion
 > [!Warning]
 > **Si al ejecutar:**
@@ -135,17 +128,14 @@ Copiar todo lo que salga
 			Hi user_name! You've successfully authenticated
 			```
 
-
 > [!Note]
 > **Ya puedes hacer:**
 > ```Bash
 > git clone git@github.com:usuario/repo.git
 > git pull
 > git push
-> ```
-> 	
+> ``` 	
 
----
 #### 8. Verificar repositorios
 - **Dentro del proyecto:**
 	```Bash
@@ -165,8 +155,6 @@ Copiar todo lo que salga
 > ```Bash
 > git remote set-url origin git@github.com:TU_USUARIO/TU_REPO.git
 > ```
-
----
 
 > [!Tip]
 > ESTE PROCESO SOLO SE HACE UNA VEZ POR EQUIPO

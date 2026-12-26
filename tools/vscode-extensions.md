@@ -1,7 +1,5 @@
 <h1 align="center">MIS EXTENSIONES INSTALADAS EN VISUAL STUDIO CODE</h1>
 
----
-
 | Logo                                      | Nombre y Versión                | Publicador             |
 | :---:                                     |     :---:                       |   :---:                |
 | ![alt text](/imgs/angular.png)            | Angular Language Service        | Angular                |

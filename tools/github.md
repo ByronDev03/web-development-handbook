@@ -4,16 +4,12 @@
 Es una plataforma web para alojar proyectos que usan Git. Permite colaborar con otras personas, gestionar versiones de código y trabajar en equipo de forma eficiente.
 </p>
 
----
-
 ## ¿Para qué sirve?
 - **Alojar código:** Guardar proyectos en la nube de forma segura.
 - **Colaborar:** Permite trabajar con otras personas en el mismo proyecto.
 - **Control de versiones:** Lleva un historial de cambios y vuelve a versiones anteriores.
 - **Ramas y fusiones:** Desarrollar nuevas funciones sin afectar el código principal.
 - **Portafolio:** Mostrar los proyectos y contribuciones a los demás.
-
----
 
 ## Conceptos claves
 - **Repositorio (Repo):** Es un proyecto que contiene todos los archivos y el historial de cambios.
@@ -22,8 +18,6 @@ Es una plataforma web para alojar proyectos que usan Git. Permite colaborar con 
 - **Pull Request (PR):** Es una solicitud para fusionar los cambios de una rama a otra (usualmente a main).
 - **Merge:** Es unir los cambios de una rama a otra.
 - **Issue:** Sirve para reportar errores, proponer mejoras o discutir tareas.
-
----
 
 ## Flujo de trabajo básico
 1. **Clonar un repositorio:** Descarga una copia del repositorio a una computadora.
@@ -61,21 +55,15 @@ Es una plataforma web para alojar proyectos que usan Git. Permite colaborar con 
 > [!NOTE]
 > El código ahora forma parte del proyecto.
 
----
-
 ## ¿Cómo se ve en Github?
 <div align="center">
   <img src="/imgs/repository-github.avif" width="600" alt="Repositorio en GitHub"/>
 </div>
 
----
-
 ## Ramas: ejemplo visual
 <div align="center">
   <img src="/imgs/branches-github.avif" width="600" alt="Ramas"/>
 </div>
-
----
 
 ## Archivo README.md
 Es la tarjeta de presentación de todo proyecto.<br>
@@ -95,16 +83,12 @@ npm start
 
 ```
 
----
-
 ## Comandos útiles de Git
 - `git status:` Muestra el estado de los archivos.
 - `git log:` Muestra el historial de commits.
 - `git branch:` Lista las ramas existentes.
 - `git checkout <rama>:` Cambia a otra rama.
 - `git pull:` Descarga cambios del repositorio.
-
----
 
 ## Buenas prácticas
 - ✅ Escribir commits claros y descriptivos.
@@ -113,15 +97,11 @@ npm start
 - ✅ Revisar el código antes de hacer merge.
 - ✅ Actualizar la rama `main` con frecuencia
 
----
-
 ## ¿Dónde empezar?
 1. Crear una cuenta en `github.com`
 2. Crear un nuevo repositorio
 3. Seguir el flujo de trabajo.
 4. Colaborar y contruir nuevos proyectos.
-
----
 
 ## En resumen
 GitHub + Git permiten colaborar, mantener un historial de cambios y construir mejores proyectos de software en equipo.

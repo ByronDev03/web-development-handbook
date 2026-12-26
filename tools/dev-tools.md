@@ -1,7 +1,5 @@
 <h1 align="center">MIS HERRAMIENTAS DE TRABAJO INSTALADAS</h1>
 
----
-
 | Logo                              | Herramienta             | Link de Descarga                                       |
 | :---:                             |     :---:               |   :---:                                                | 
 | ![alt text](/imgs/brave.png)      | Brave                   | [Download](https://brave.com/es)                       |
