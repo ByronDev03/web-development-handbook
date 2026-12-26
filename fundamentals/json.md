@@ -1,13 +1,9 @@
 <h1 align="center">JAVASCRIPT OBJECT NOTATION (JSON)</h1>
 
----
-
 ## ¿Qué es JSON?
 JSON significa **JavaScript Object Notation** (Notación de Objetos de JavaScript). Es un **formato ligero de intercambio de datos**, que es fácil de leer para los humanos y fácil de analizar para las computadoras. Aunque viene de JavaScript, hoy en día se usa en casi todos los lenguajes de programación.
 
 Se usa mucho para **enviar datos entre un cliente (por ejemplo, un navegador) y un servidor**, o para guardar configuraciones.
-
----
 
 ## Estrcutura Básica
 Un JSON se basa en **dos estructuras principales:**
@@ -45,8 +41,6 @@ Los objetos y arreglos pueden **anidarse:**
     }
     ```
 
----
-
 ## Reglas Importantes
 - Las **claves siempre deben ir entre comillas dobles `" "`**.
 - Los valores pueden ser:
@@ -58,15 +52,11 @@ Los objetos y arreglos pueden **anidarse:**
     - **Arreglo:** [1, 2, 3]
 - No se permiten **comentarios** en JSON (a diferencia de otros formatos como YAML).
 
-----
-
 ## ¿Para qué se usa JSON?
 - Intercambio de datos entre **frontend** y **backend.**
 - Guardar configuraciones de aplicaciones.
 - APIs modernas devuelven datos en JSON casi siempre.
 - Serialización de datos: convertir un objeto de un lenguaje a texto JSON para enviarlo o almacenarlo.
-
----
 
 ## Ejemplo Práctico
 Supongamos que quieres guardar información de varios usuarios:
@@ -86,13 +76,9 @@ Supongamos que quieres guardar información de varios usuarios:
 ```
 Aqui tenemos un **arreglo de objetos**, cada uno representando un usuario.
 
----
-
 ## Nota Importante
 - JSON solo **almacena datos.**
 - Necesitas un lenguaje que lo lea y haga algo  con esos datos.
-
----
 
 ## Entonces...
 La función principal de un JSON es **almacenar y transmitir datos de manera estructurada y legible,** no ejecutar acciones por sí mismo.
@@ -138,8 +124,6 @@ Dicho de otra forma: **JSON es un formato de datos, no un programa.**
     const usuario = {nombre: "Byron", edad: 25}
     ```
     Se puede convertir a JSON con **JSON.stringify** (usuario) y enviar a otro sistema.
-
----
 
 ## En conclusión
 - Su función principal es la de **almacenar y transmitir** datos.

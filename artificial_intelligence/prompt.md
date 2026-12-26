@@ -4,8 +4,6 @@
 Un prompt es la información o instrucción que le damos a una IA para guiar su respuesta.
 </p>
 
----
-
 ## ¿Qué es?
 Es el texto, instrucción o contexto que una persona le da a un modelo de IA para indicar qué necesita, cómo lo quiere y qué tipo de respuesta espera.
 
@@ -14,16 +12,12 @@ Es el texto, instrucción o contexto que una persona le da a un modelo de IA par
 - **Define el objetivo:** Inidcar el resultado que se busca.
 - **Puede pedir formato:** Puede solictar ejemplos, listas, pasos o tono.
 
----
-
 ## ¿Cómo funciona?
 El prompt guía al modelo para interpretar la petición y generar una respuesta.
 
 <div align="center">
     <img src="/imgs/prompt1.avif" width="600" alt="¿Cómo funciona un Prompt?"/>
 </div>
-
----
 
 ## ¿Para qué sirve?
 - **Indicar la tarea:** Puede pedir explicar, resumir, traducir, generar o analizar.
@@ -33,8 +27,6 @@ El prompt guía al modelo para interpretar la petición y generar una respuesta.
 
 > [!NOTE]
 > Un buen prompt reduce la confusión y mejora la calidad del resultado.
-
----
 
 ## Ejemplo práctico
 Mismo tema, disitinto nivel de claridad.
@@ -47,15 +39,11 @@ Mismo tema, disitinto nivel de claridad.
 > [!NOTE]
 > Python es un lenguaje fácil de aprender. Por ejemplo, puedes usarlo para mostrar mostrar mensajes, hacer cálculos o crear automatizaciones básicas.
 
-----
-
 ## ¿Qué debe enseñar?
 Debe enseñar que la calidad, el contexto y la precisión del prompt influyen directamente en la calidad de la respuesta generada por la IA.
 
 > [!NOTE]
 > Un prompt **más claro** produce **respuestas más útiles**.
-
----
 
 ## Características clave
 - **Claridad:** La IA entiende mejor instrucciones directas.

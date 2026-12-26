@@ -7,21 +7,15 @@
 La IA como copiloto que potencia a los desarrolladores en todo el ciclo de vida del software.
 </p>
 
----
-
 ## ¿Qué es?
 Enfoque de desarrollo de software donde la inteligencia artificial asiste a los desarrolladores en tareas repetitivas, complejos o que requieren mucho tiempo.
 El desarrollador mantiene el control, **revisa y valida** todo lo que genera la IA.
-
----
 
 ## ¿Cómo funciona?
 1. El desarrollador describe la intención.
 2. La IA genera sugerencias, código o soluciones.
 3. El desarrollador revisa, ajusta y valida.
 4. Se integra y se prueba en el proyecto.
-
----
 
 ## ¿En que ayuda la IA?
 - Autocompletado inteligente de código. 
@@ -33,8 +27,6 @@ El desarrollador mantiene el control, **revisa y valida** todo lo que genera la 
 - Documentación automática.
 - Traducción entre lenguajes.
 
----
-
 ## Aplicaciones
 - Desarrollo web
 - Aplicaciones móviles
@@ -44,8 +36,6 @@ El desarrollador mantiene el control, **revisa y valida** todo lo que genera la 
 - Videjuegos
 - Y más...
 
----
-
 ## Beneficios
 - ✅ Mayor productividad
 - ✅ Menos errores
@@ -53,8 +43,6 @@ El desarrollador mantiene el control, **revisa y valida** todo lo que genera la 
 - ✅ Aprendizaje continuo
 - ✅ Automatización de tareas
 - ✅ Enfoque en la creatividad e innovación
-
----
 
 ## Herramientas populares
 - <img src="https://cdn.simpleicons.org/githubcopilot/ffffff" width="20"/> **GitHub Copilot:** Asistente de código con IA
@@ -65,8 +53,6 @@ El desarrollador mantiene el control, **revisa y valida** todo lo que genera la 
 - **Amazon Q Developer:** Asistente de IA para desarrollo
 - **Tabnine:** Autocompletado inteligente 
 
----
-
 ## Buenas prácticas
 - Revisar siempre el código generado por la IA
 - No depender 100% de la IA
@@ -75,8 +61,6 @@ El desarrollador mantiene el control, **revisa y valida** todo lo que genera la 
 - Usar la IA como apoyo, no como reemplazo
 - Mantener actualizado en herramientas y buenas prácticas
 
----
-
 ## ¿Para quién es?
 - Desarrolladores principiantes
 - Desarrolladores expertos
@@ -84,10 +68,6 @@ El desarrollador mantiene el control, **revisa y valida** todo lo que genera la 
 - Estudiantes de programación
 - Cualquier persona que contribuya software
 
----
-
 > [!IMPORTANT]
 > **La IA no reemplaza al desarrollador, lo potencia.**
 > La experiencia, criterio y creatividad siguen siendo esenciales.
-
-          

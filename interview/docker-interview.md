@@ -3,8 +3,6 @@ PREGUNTAS PARA ENTREVISTA<br>
 (VERSIÓN DOCKER)
 </h1>
 
----
-
 1. **¿Qué es Docker y qué problema resuelve?**
     <details>
     <summary>Solución</summary>

@@ -3,8 +3,6 @@ PREGUNTAS PARA ENTREVISTA JUNIOR<br>
 (VERSIÓN JAVA)
 </h1>
 
----
-
 1. **¿Cuál es la última versión de Java?**
     <details>
     <summary>Solución</summary>

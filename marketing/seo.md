@@ -1,11 +1,7 @@
 <h1 align="center">SEARCH ENGINE OPTIMIZATION (SEO)</h1>
 
----
-
 ## ¿Qué es?
 SEO significa *Search Engine Optimization* (Optmización en Motores de Búsqueda). Es la *optimización orgánica* para que un sitio web aparezca en los primeros resultados de los buscadores (Google, Bing, etc.) *sin pagar anuncios*. Se centra en mejorar la *visibilidad natural* a mediano y largo plazo.
-
----
 
 ## Prinicpales áreas del SEO:
 1. **SEO On-Page (Dentro del sitio): Es todo lo que optimizas dentro de tu propia página web.** 
@@ -26,8 +22,6 @@ SEO significa *Search Engine Optimization* (Optmización en Motores de Búsqueda
     - Optmización para móviles (responsive).
     - Seguridad (HTTPS).
 
----
-
 ## Características
 - Es orgánico (no pagas por clic).
 - Resultados a mediano y largo plazo.
@@ -38,19 +32,13 @@ SEO significa *Search Engine Optimization* (Optmización en Motores de Búsqueda
 - Genera tráfico constante si se trabaja bien.
 - Más económico a largo plazo, pero requiere tiempo y estrategia.
 
----
-
 ## Ventajas
 - Resultados durareros.
 - Credibilidad.
 - Costo más bajo a largo plazo.
 
----
-
 ## Desventajas
 - Toma tiempo (meses) en mostrar resultados.
-
----
 
 ## Ejemplo práctico: Una empresa de venta de productos de limpieza quiere vender más limpiadores ecológicos en línea.
 

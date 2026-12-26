@@ -1,19 +1,13 @@
 <h1 align="center">SEARCH ENGINE MARKETING (SEM)</h1>
 
----
-
 ## ¿Qué es?
 SEM significa *Search Engine Marketing* (Marketing en Motores de Búsqueda). Es la *publicidad pagada en buscadores*, principalmente en *Google Ads*. Funciona con un sistema de *pujas por palabras clave:* pagas cada vez que alguien hace clic en tu anuncio *(CPC-Costo por Clic)*.
-
----
 
 ## Tipos de campañas SEM:
 - **Búsqueda:** Anuncios que aparecen en Google cuando alguien busca tu palabra clave.
 - **Display:** Banners en sitios web asociados a Google.
 - **Shopping:** Anuncios de productos con imagen y precio.
 - **Video (YouTube Ads):** Anuncios antes o durante videos.
-
----
 
 ## Características
 - Es publicidad pagada en buscadores.
@@ -24,19 +18,13 @@ SEM significa *Search Engine Marketing* (Marketing en Motores de Búsqueda). Es 
 - Dejas de pagar → desaparece el anuncio.
 - Ideal para lanzamientos, promociones y ventas rápidas.
 
----
-
 ## Ventajas
 - Resultados inmediatos.
 - Control de presupuesto.
 - Segmentación precisa
 
----
-
 ## Desventajas
 - Cuando dejas de pagar, dejas de aparecer.
-
----
 
 ## Ejemplo práctico: Una empresa de venta de productos de limpieza quiere vender más limpiadores ecológicos en línea.
 
@@ -60,8 +48,6 @@ SEM significa *Search Engine Marketing* (Marketing en Motores de Búsqueda). Es 
 
 Así, *SEM* acelera las ventas al inicio y *SEO* asegura la permanencia.
 
----
-
 ## CPC (Costo Por Clic)
 - Es lo que *pagas cada vez que alguien hace clic en tu anuncio*
 - **Ejemplo:**
@@ -70,8 +56,6 @@ Así, *SEM* acelera las ventas al inicio y *SEO* asegura la permanencia.
 - Se usa mucho en *Google Ads de búsqueda* porque lo importante es que la persona realmente visiste tu sitio.
 
 Sirve cuando quieres *tráfico directo o ventas*.
-
----
 
 ## CPM (Costo Por Mil Impresiones)
 - Es lo que *pagas por cada 1,000 veces que muestra tu anuncio,* aunque nadie haga clic.
@@ -82,13 +66,9 @@ Sirve cuando quieres *tráfico directo o ventas*.
 
 Sirve cuando buscas *visibilidad y reconocimiento de marca.*
 
----
-
 <div align="center">
   <img src="/imgs/sem.avif" width="600" alt="sem"/>
 </div>
-
----
 
 ## Diferencias clave entre SEO y SEM
 
@@ -99,8 +79,6 @@ Sirve cuando buscas *visibilidad y reconocimiento de marca.*
 | **Confianza**  | Más creible para usuarios  | Limitados al presupuesto        |
 | **Estrategia** | Optimización continúa      | Campañas pagadas y segmentadas  |
 
----
-
 ## Resumen práctico
 - **CPC:** Pagas por acción (clics).
 - **CPM:** Pagas por exposición (visualizaciones).
@@ -110,6 +88,3 @@ Sirve cuando buscas *visibilidad y reconocimiento de marca.*
 - **SEM:** Obtener visibilidad rápida y controlada.
 
 Lo ideal es combinarlos: usar SEM al inicio para generar tráfico inmediato y, en paralelo, trabajar SEO para lograr autoridad y permanencia.
-
----
-

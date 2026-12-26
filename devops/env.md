@@ -1,10 +1,6 @@
 <h1 align="center">¿QUÉ ES EL ARCHIVO .ENV?</h1>
 
----
-
 El archivo **.env** (environment) se usa para guardar variable de entorno fuera del código fuente. Permite configurar la aplicacipin según el entorno (desarrollo, pruebas, producción) de forma segura y flexible.
-
----
 
 ## ¿Por qué es importante?
 - ✅ Protege información sensible (claves, contraseñas).
@@ -12,15 +8,11 @@ El archivo **.env** (environment) se usa para guardar variable de entorno fuera 
 - ✅ Evita cambiar código cuando cambian los datos.
 - ✅ Hace tu aplicación más portable y escalable.
 
----
-
 ## ¿Para qué sirve?
 - **Guardar credenciales:** Claves de API, contraseñas, tokens, etc.
 - **Configurar la aplicación:** URLs, puertos, modos, características, etc.
 - **Diferentes entornos:** Desarrollo, pruebas y producción sin cambiar el código. 
 - **Trabajo en equipo:** Cada desarrollador usa su propio .env sin exponer datos.
-
----
 
 ## ¿Cómo se ve un archivo .ENV?
 ```Bash
@@ -43,8 +35,6 @@ DB_PASSWORD=secreto123
 > Cada línea tiene un formato CLAVE=valor
 > Las líneas que comienzan con `#` son comentarios
 
----
-
 ## ¿Dónde y cómo se usa?
 - **En frameworks populares**
     - <img src="https://cdn.simpleicons.org/node.js" width="20"/> **Node.js:** `process.env.MI_CLAVE`
@@ -57,8 +47,6 @@ DB_PASSWORD=secreto123
     - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="20"/> **Next.js:** `Variables disponibles en process.env.NEXT_PUBLIC_*`
     - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="20"/> **Django:** `Usa python-decouple o django-environ.`
     - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="20"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="20"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="20"/> **Vite / React / Vue:** `Variables con VITE_(ej: VITE_API_URL)`
-
----
 
 ## Ejemplos de uso
 - **Base de datos**
@@ -82,8 +70,6 @@ DB_PASSWORD=secreto123
     - `APP_DEBUG=false`
     - `JWT_SECRET=secreto456`
 
----
-
 ## Buenas prácticas
 - **Nunca subir el .env al repositorio:** Agregarlo al .gitignore. 
 - **Usar variables descriptivas y consistentes:** Ej: DB_HOST en lugar de host
@@ -99,8 +85,6 @@ DB_PASSWORD=secreto123
 .env.*
 !.env.example
 ```
-
----
 
 ## .ENV.EXAMPLE
 Compartir un archivo de ejemplo sin los valores reales para que otros desarrolladores sepan qué variables necesit el proyecto.
@@ -122,8 +106,6 @@ DB_PASSWORD=
     cp .env.example .env
     ```
 
----
-
 ## Ejemplo: Distintos entornos
 **.env.development**
 ```Bash
@@ -144,17 +126,11 @@ DB_DATABASE=mi_app_prod
 > [!IMPORTANT]
 > La aplicación debe cargar el archivo correcto según el entorno deonde se ejecute.
 
----
-
 ## Tips rápidos
 - ⭐ Reiniciar el servidor después de cambiar el .env 
 - ⭐ No poner espacios alrededor del `=`
 - ⭐ Usar comillas solo si el valor lo necesita
 - ⭐ Documentar tus variables en un .env.example 
 
----
-
 ## En resumen
 El archivo .env es clave para mantener tu configuración segura, flexible y portable. Usarlo siempre y nunca exponer los secretos de una app.<br>
-
----

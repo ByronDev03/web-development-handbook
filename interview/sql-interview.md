@@ -3,8 +3,6 @@ PREGUNTAS PARA ENTREVISTA JUNIOR-MID<br>
 (VERSIÓN SQL)
 </h1>
 
----
-
 1. **¿Cuál es la diferencia entre INNER JOIN, LEFT JOIN y RIGHT JOIN?**
     <details>
     <summary>Solución</summary>
@@ -55,7 +53,6 @@ PREGUNTAS PARA ENTREVISTA JUNIOR-MID<br>
     );
     ``` 
     </details><br>
-
 
 4. **¿Qué hace GROUP BY y qué funciones de agregación existen?**
     <details>

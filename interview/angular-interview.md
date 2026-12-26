@@ -3,8 +3,6 @@ PREGUNTAS PARA ENTREVISTA JUNIOR<br>
 (VERSIÓN ANGULAR)
 </h1>
 
----
-
 1. **¿Conoces las diferencias entre las versiones de Angular?**
     <details>
     <summary>Solución</summary>

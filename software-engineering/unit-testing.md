@@ -4,19 +4,13 @@
 Comprueban pequeñas partes del código de forma aislada para detectar errores rápidamente.
 </p>
 
----
-
 ## ¿Qué es?
 Es una prueba automática que verifica que una **unidad pequeña** de **código** (función, método, componente, etc.) hace exactamente lo que debe hacer.
-
----
 
 ## ¿Cómo funcionan?
 <div align="center">
   <img src="/imgs/unit-testing1.avif" width="600" alt="¿Cómo funciona un unit testing?" />
 </div>
-
----
 
 ## Beneficios clave
 - **Menos bugs:** Detecta problemas desde el inicio. 
@@ -24,22 +18,16 @@ Es una prueba automática que verifica que una **unidad pequeña** de **código*
 - **Confianza:** Sabes que tu código sigue funcionando.
 - **Ahorra tiempo:** Se encuntran errores rápido y barato.
 
----
-
 ## ¿Dónde encajan en TDD?
 <div align="center">
   <img src="/imgs/unit-testing2.avif" width="600" alt="¿Dónde encajan en TDD?" />
 </div>
-
----
 
 ## ¿Porqué son importantes?
 - **Detectan errores:** Encuentran fallos antes de que lleguen a producción.
 - **Código más confiable:** Facilitan refactorizar sin miedo a romper funcionalidad.
 - **Desarrollo más rapido:** Automatizan la verificación del código.
 - **Mejor colaboración:** Dan seguridad a todo el equipo.
-
----
 
 ## Ejemplo práctico (JavaScript + Jest)
 - **Código a probar**
@@ -82,14 +70,10 @@ Es una prueba automática que verifica que una **unidad pequeña** de **código*
     Ran all test suites.
     ```
 
----
-
 ## Tipos de tests
 - **Unitarios:** Prueban unidades pequeñas de código de forma aislada.
 - **Integración:** Verifican que varias partes funcionen juntas.
 - **E2E (End to End):** Simulan el uso real de la aplicación completa.
-
----
 
 ## Herramientas populares
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" alt="Jest" width="28"/> Jest
@@ -97,8 +81,6 @@ Es una prueba automática que verifica que una **unidad pequeña** de **código*
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mocha/mocha-original.svg" alt="Mocha" width="28"/> Mocha
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jasmine/jasmine-original.svg" alt="Jasmine" width="28"/> Jasmine
 - <img src="https://testing-library.com/img/octopus-64x64.png" alt="Testing Library" width="28"/> Testing Library
-
----
 
 ## En resumen
 Los tests unitarios ayudan a escribir código más limpio, confiable y fácil de mantener.

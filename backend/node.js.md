@@ -1,7 +1,5 @@
 <h1 align="center">¿QUÉ ES NODE.JS</h1>
 
----
-
 Es un **entorno de ejecución de JavaScript** que te permite usar este lenguaje **fuera del navegador,** por ejemplo en tu computadora o en un servidor.
 
 Antes, **JavaScript solo se ejecutaba dentro de un navegador web** (como Chrome o Firefox).
@@ -12,8 +10,6 @@ Con Node.js, ahora puedes usar JavaScript para crear:
 - Herramientas de línea de comandos
 - APIs
 - Y hasta programas de escritorio o apps IoT
-
----
 
 ## ¿Cómo funciona?
 Está construido sobre el **motor V8 de Google Chrome,** el mismo que interpreta y ejecuta JavaScript en el navegador.
@@ -28,8 +24,6 @@ fs.writeFileSync('mensaje.txt', '¡Hola desde Node.js!');
 
 Este código crea un archivo en tu computadora, algo imposible desde un navegador.
 
----
-
 ## Arquitectura y características principales
 | Característica                | Explicación                                                                                              |
 | ------------------------------| -------------------------------------------------------------------------------------------------------- |
@@ -38,8 +32,6 @@ Este código crea un archivo en tu computadora, algo imposible desde un navegado
 | **Rápido y eficiente**        | Gracias al motor V8 y su diseño orientado a I/O asíncrono.                                               |
 | **Ideal para servidores**     | Permite crear servidores web muy ligeros y escalables.                                                   |
 | **Integrado con npm**         | Viene con el gestor de paquetes npm, que te da acceso a millones de librerías.                           |
-
----
 
 ## Ejemplo práctico: servidor básico en Node.js
 **Crea un archivo llamado `server.js`:**
@@ -68,8 +60,6 @@ Y verás el mensaje:
 
 **¡Hola desde mi primer servidor Node.js!**
 
----
-
 ## ¿Para qué se usa Node.js?
 | Uso                               | Ejemplo                                       |
 | --------------------------------- | --------------------------------------------- |
@@ -79,21 +69,15 @@ Y verás el mensaje:
 | **Bots y automatización**         | Bots de Discord, Telegram, etc.               |
 | **Apps multiplataforma**          | Con frameworks como Electron o React Native   |
 
----
-
 ## Ventajas
 - Usa el mismo lenguaje (JavaScript) en frontend y backend.
 - Muy rápido para aplicaciones que manejan muchas conexiones.
 - Gran comunidad y soporte.
 - npm te da acceso a millones de paquetes.
 
----
-
 ## Desventajas
 - No es ideal para tareas que requieren **mucho procesamiento** (como cálculos pesados).
 - Su asincronía puede ser difícil al principio para programadores nuevos.
-
----
 
 ## ¿Qué es el Event Loop?
 El **Event Loop** (bucle de eventos) es el **mecanismo interno de Node.js** que permite ejecutar muchas tareas al mismo tiempo, **sin bloquear el programa,** aunque solo use **un único hilo (thread).**
@@ -125,23 +109,11 @@ Tarea con retardo
 Porque el **Event Loop** detecta que `setTimeout()` es una tarea asíncrona (tardará 2 segundos),
 entonces la **manda a otro lugar (la cola de tareas) y sigue adelante con el resto del programa.**
 
----
-
 ## ¿Cómo funciona el flujo internamente?
-1. **Call Stack (pila de llamadas):**
-
-    Donde Node ejecuta el código JavaScript línea por línea.
-
-2. **Event Table:**
-
-    Donde se registran las tareas asíncronas (como timers, lecturas de archivos, peticiones HTTP, etc.).
-
-3. **Callback Queue (cola de espera):**
-
-    Cuando una tarea asíncrona termina, su “callback” se mueve aquí esperando ser ejecutado.
-
+1. **Call Stack (pila de llamadas):** Donde Node ejecuta el código JavaScript línea por línea.
+2. **Event Table:** Donde se registran las tareas asíncronas (como timers, lecturas de archivos, peticiones HTTP, etc.).
+3. **Callback Queue (cola de espera):** Cuando una tarea asíncrona termina, su “callback” se mueve aquí esperando ser ejecutado.
 4. **Event Loop:**
-
     Es el vigilante.
 
     Constantemente pregunta:
@@ -150,14 +122,10 @@ entonces la **manda a otro lugar (la cola de tareas) y sigue adelante con el res
 
     Si sí, saca el siguiente callback de la cola y lo ejecuta.
 
----
-
 ## Representación simple:
 ```
 Código principal → Event Table → Callback Queue → Event Loop → Call Stack → Resultado
 ```
-
----
 
 ## Ejemplo con tareas reales
 ```JavaScript
@@ -182,19 +150,13 @@ Archivo leído
 Mientras Node lee el archivo (operación lenta), el Event Loop deja que el programa continúe.
 Cuando termina, ejecuta el callback `console.log("Archivo leído")`.
 
----
-
 ## Beneficio principal
-
 Gracias al Event Loop:
 - Node.js no se bloquea con tareas lentas.
 - Puede atender miles de conexiones simultáneas con un solo hilo.
 - Es ideal para servidores web, APIs y aplicaciones en tiempo real (chats, sockets, etc.).
 
----
-
 ## Diagrama del funcionamiento del Event Loop en Node.js
-
 <div align="center">
   <img src="/imgs/event-loop.avif" width="600" alt="Event Loop" />
 </div>
@@ -246,8 +208,6 @@ console.log('3');
 3
 2
 ```
-
----
 
 ## En resumen
 | Componente         | Función                               |

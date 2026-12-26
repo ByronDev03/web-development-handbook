@@ -1,7 +1,5 @@
 <h1 align="center">SIGNIFICADO DE SIGLAS EN INFORMÁTICA</h1>
 
----
-
 <h3 align="center">Web y Redes</h3>
 
 | SIGLA        | SIGNIFICADO EN INGLÉS               | SIGNIFICADO EN ESPAÑOL                            |
@@ -129,5 +127,3 @@
 | ***ERP***    | Enterprise Resource Planning        | Planificación de Recursos Empresariales          |
 | ***BI***     | Business Intelligence               | Inteligencia de Negocios                         |
 | ***POS***    | Point Of Sale                       | Punto de Venta                                   |
-
-

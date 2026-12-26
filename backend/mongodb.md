@@ -4,8 +4,6 @@
 Almacena información en documentos flexibles en lugar de las tradicionales filas y columnas.
 </p>
 
----
-
 ## ¿Qué es MongoDB?
 Es una base de datos NoSQL orientada a documentos, diseñada para ser escalable, flexible y fácil de usar.
 Guarda los datos en documentos similares a JSON en lugar de tablas y filas.
@@ -14,8 +12,6 @@ Guarda los datos en documentos similares a JSON en lugar de tablas y filas.
 - **Escalable:** Escala horizontalmente de forma sencilla.
 - **Alto rendimiento:** Optimizado para grandes volúmnes de datos.
 - **Open Source:** Código abierto y con una gran comunidad.
-
----
 
 ## ¿Cómo funciona?
 <div align="center">
@@ -34,8 +30,6 @@ Guarda los datos en documentos similares a JSON en lugar de tablas y filas.
 - **Sharding (escalabilidad)**
 - **Replica Set (alta disponibilidad)**
 
----
-
 ## Características clave
 - **Modelo de documentos:** Almacena datos en documentos BSON (similar a JSON).
 - **Esquema flexible:** No requiere estructura fija. Cada documento es único.
@@ -43,8 +37,6 @@ Guarda los datos en documentos similares a JSON en lugar de tablas y filas.
 - **Índices:** Mejora el rendimiento de las consultas.
 - **Escalabilidad horizontal:** Con sharding puedes distribuir datos en múltiples servidores.
 - **Alta disponibilidad:** Replica sets para tolerancia a fallos.
-
----
 
 ## Ejemplo de documento (JSON)
 ```JSON
@@ -62,8 +54,6 @@ Guarda los datos en documentos similares a JSON en lugar de tablas y filas.
   "creado_en": ISODate("2026-10-05T10:00:003")
 }
 ```
-
----
 
 ## Ejemplo: consulta
 
@@ -86,22 +76,16 @@ db.usuarios.deleteOne({
   { _id: ObjectId("6649c1...") })
 ```
 
----
-
 ## Estructura: Base de datos
 <div align="center">
   <img src="/imgs/mongodb2.avif" width="600" alt="Estructura MongoDB" />
 </div>
-
----
 
 ## MongoDB Compass
 Herramienta oficial de MongoDB para explorar, visualizar y administrar datos de forma sencilla y gráfica.
 <div align="center">
   <img src="/imgs/mongodb3.avif" width="600" alt="MongoDB Compass" />
 </div>
-
----
 
 ## Casos de uso
 - Aplicaciones Web y Móviles
@@ -110,16 +94,12 @@ Herramienta oficial de MongoDB para explorar, visualizar y administrar datos de 
 - IoT y Big Data
 - Logs y analítica en tiempo real
 
----
-
 ## Ventajas
 - ✅ Muy flexible
 - ✅ Desarrollo más rápido
 - ✅ Escala fácilmente
 - ✅ Gran comunidad
 - ✅ Integración nativa con JSON
-
----
 
 ## ¿Dónde se usa?
 - <img src="https://cdn.simpleicons.org/ebay" alt="eBay" width="28"> eBay
@@ -129,8 +109,6 @@ Herramienta oficial de MongoDB para explorar, visualizar y administrar datos de 
 - <img src="/imgs/linkedin.avif" alt="LinkedIn" width="28"> LinkedIn
 - <img src="/imgs/forbes.avif" alt="Forbes" width="28"> Forbes
 - y muchas más...
-
----
 
 ## En resumen
 MongoDB es una base de datos NoSQL orientada a documentos que te permite guardar datos de forma flexible, escalar fácilmente y desarrollar aplicaciones modernas de manera más rápida y eficiente.

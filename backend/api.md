@@ -77,7 +77,6 @@ Supongamos que se usa una app del clima en tu celular:
 > La API responde en JSON con la información solicitada.
 
 ## Beneficios de usar APIs
-
 - Aceleran el desarrollo al reutilizar servicios existentes.
 - Reducen costos y esfuerzo de desarrollo.
 - Permiten integrar servicios y sistemas diferentes.

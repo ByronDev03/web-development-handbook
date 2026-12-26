@@ -4,8 +4,6 @@
 Sirve aplicaciones, balancea tráfico y actuá como proxy inverso.
 </p>
 
----
-
 ## ¿Qué es NGINX?
 NGINX (pronunciado *"engine-x"*) es un servidor web de alto rendimiento, proxy inverso, balanceador de carga y caché HTTP.
 Es ligero, escalable y se usa para mejorar el rendimiento, seguridad y disponibilidad de aplicaciones.
@@ -15,8 +13,6 @@ Es ligero, escalable y se usa para mejorar el rendimiento, seguridad y disponibi
 - **Flexible:** Configuración potente y modular.
 - **Open Source:** Gratuito y con grand comunidad.
 
----
-
 ## ¿Cómo funciona?
 <div align="center">
   <img src="/imgs/nginx1.avif" width="600" alt="Funcionamiento de NGINX"/>
@@ -25,8 +21,6 @@ Es ligero, escalable y se usa para mejorar el rendimiento, seguridad y disponibi
 > [!NOTE]
 > NGINX recibe las solicitudes de los clientes y decide a dónde enviarlas.
 > Puede servir archivos estáticos, balancear entre servidores y mejorar la seguridad.
-
----
 
 ## Características principales
 - Servidor web rápido y eficiente. 
@@ -38,8 +32,6 @@ Es ligero, escalable y se usa para mejorar el rendimiento, seguridad y disponibi
 - Configuración simple y poderosa
 - Alta disponibilidad y escalabilidad.
 
----
-
 ## ¿Para qué se usa?
 - **Servidor web:** Sirve sitios web y archivos estáticos.
 - **Balanceador de carga:** Distribuye el tráfico entre múltiples servidores.
@@ -47,8 +39,6 @@ Es ligero, escalable y se usa para mejorar el rendimiento, seguridad y disponibi
 - **Caché:** Acelera respuestas almacenamiento contenido.
 - **API Gateway:** Gestiona y protege APIs y microservicios.
 - **Alta disponibilidad:** Mejora la tolerancia a fallos.
-
----
 
 ## Ejemplo de configuración básica
 ```Bash
@@ -69,14 +59,10 @@ server {
 }
 ```
 
----
-
 ## Flujo de una solicitud
 <div align="center">
   <img src="/imgs/nginx2.avif" width="600" alt="Flujo de una solicitud NGINX"/>
 </div>
-
----
 
 ## NGINX vs Otros
 | ASPECTO         | NGINX                                       | APACHE                 | HAProxy                           |
@@ -87,15 +73,11 @@ server {
 | Configuración   | Simple pero potente                         | Más compleja           | Media                             |
 | Uso principal   | Web, APIs, Proxy, Balanceo, Caché           | Sitios web             | Balanceo de carga especializado   |
 
----
-
 ## ¿Dónde se usa NGINX?
 - **En la nube** (AWS, GCP, Azure, etc.)
 - **Contenedores** (Docker, Kubernetes)
 - **Microservicios** y arquitecturas modernas
 - **Grandes sitios web** y aplicaciones de alto tráfico
-
----
 
 ## Comandos útiles
 ```Bash
@@ -106,16 +88,12 @@ nginx -s stop    # Detener NGINX
 nginx -s start   # Iniciar NGINX
 ```
 
----
-
 ## Beneficios clave
 - ✅ Mejora el rendimiento de las aplicaciones que se crean
 - ✅ Reduce la carga en servidores backend
 - ✅ Aumenta la seguridad y control de acceso
 - ✅ Escala fácilmente
 - ✅ Optimiza el uso de recursos
-
----
 
 ## En resumen
 NGINX es mucho más que un servidor web. Es una herramienta poderosa para entregar aplicaciones más rápidas, seguras y escalables.

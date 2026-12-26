@@ -2,8 +2,6 @@
 
 <h1 align="center">"El sistema nervioso central de una empresa"</h1>
 
----
-
 | Aspecto                    | ERP                     | CRM                                                    |
 | :---:                      | :---:                   |   :---:                                                | 
 | **Significado**            | Enterprise Resource Planning (Planificación de Recursos Empresariales) | Customer Relationship Management (Gestión de Relaciones con Clientes)|
@@ -13,8 +11,6 @@
 | **Usuarios principales**   | Contadores, administrativos, logística y producción. | Equipos de ventas, marketing y soporte.|
 | **Beneficio Clave**        | Optimización de recursos internos. | Aumento de ingresos y lealtad del cliente.|
 | **Ejemplo de uso**         | Automatizar nómina, gestionar stock en tiempo real, controlar producción | Registrar llamadas y correos de clientes, dar seguimiento o prospectos.|
-
----
 
 ## Diferencia clave
 - El **ERP** mira hacia **dentro** (procesos internos y recursos de la empresa).
@@ -36,8 +32,6 @@
     5. **Microsoft Dynamics 365 Sales:** Se integra muy bien con Office y otros productos Microsoft.
 
 **NOTA:** Algunas plataformas combinan **ERP + CRM** en un solo sistema (ejemplo: **Odoo, SAP Business One, Microsoft Dynamics 365**).
-
----
 
 ## Ejemplo práctico: Empresa de venta de productos de limpieza
 - **Usando CRM:**
@@ -62,13 +56,10 @@
     5. Finanzas ve en tiempo real el ingreso actualiza la contabilidad.
 
     **Resultado:** Se entrega rápido, sin errores y control total de inventario y finanzas.
----
 
 ## ERP + CRM trabajando juntos
 - El CRM se asegura de captar y fidelizar clientes.
 - El ERP se encarga de que todo el proceso interno (inventario, facturación, lógistica, pagos) funcione sin problemas.
-
----
 
 ## En resumen:
 - **CRM:** Vender más y conocer mejor a tus clientes.

@@ -3,8 +3,6 @@ PREGUNTAS PARA ENTREVISTA<br>
 (VERSIÓN GIT)
 </h1>
 
----
-
 1. **¿Cuál es la diferencia entre git merge y git rebase?**
     <details>
     <summary>Solución</summary>

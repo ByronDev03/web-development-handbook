@@ -4,8 +4,6 @@
 Una de las bases de datos relacionales más utilizadas para construir aplicaciones modernas.
 </p>
 
----
-
 ## ¿Qué es PostgreSQL?
 Es un sistema de gestión de bases de datos relacional, robusto, confiable y de código abierto. Soporta SQL, ACID, integridad referencial y muchas características avanzadas.
 
@@ -13,8 +11,6 @@ Es un sistema de gestión de bases de datos relacional, robusto, confiable y de 
 - **Alto rendimiento:** Optimizado para cargas de trabajo complejas y grandes volúmenes.
 - **Extensible:** Permite agregar funciones, tipos de datos y operadores propios.
 - **Comunidad activa:** Miles de contribuidores en todo el mundo.
-
----
 
 ## ¿Cómo funciona?
 <div align="center">
@@ -33,8 +29,6 @@ Es un sistema de gestión de bases de datos relacional, robusto, confiable y de 
 - **Vistas:** Consultas simplificadas
 - **Funciones:** Lógica del lado de la base de datos
 
----
-
 ## Características destacadas
 - **SQL Completo:** Soporta la mayoría de características del estándar SQL.
 - **Tipos de datos avanzados:** JSONB, Array, UUID, HSTORE, rangos, geometría y más.
@@ -42,8 +36,6 @@ Es un sistema de gestión de bases de datos relacional, robusto, confiable y de 
 - **Seguridad:** Roles, permisos granulares, cifrado y autenticación avanzada.
 - **Replicación:** Replica tus datos para alta disponibilidad y escalabilidad.
 - **Copias de seguridad:** Herramientas integradas para respaldos y recuperación.
-
----
 
 ## Ejemplo: Crear tabla y consultar
 ```sql
@@ -74,8 +66,6 @@ FROM usuarios;
 - **UUID:** Identificador único
 - **ARRAY:** Arreglos de valores
 
----
-
 ## Ejemplo: JSONB
 ```sql
 CREATE TABLE productos (
@@ -96,15 +86,11 @@ WHERE atributos->>'marca' = 'Dell';
 
 ```
 
----
-
 ## Herramientas ecosistema
 - **pgAdmin:** Interfaz gráfica para administrar las bases de datos.
 - **psql:** CLI oficial para interactuar con PostgreSQL.
 - **Docker:** Ejecuta PostgreSQL fácilmente en contenedores.
 - **ORMs:** Compatible con cualquier ORM: *Prisma, TypeORM, Sequelize, etc.*
-
----
 
 ## Casos de uso
 - Aplicaciones Web y Móviles
@@ -113,16 +99,12 @@ WHERE atributos->>'marca' = 'Dell';
 - IoT y Big Data
 - GIS (con PostGIS)
 
----
-
 ## Ventajas
 - ✅ 100% Open Source
 - ✅ Confiable y probado en producción
 - ✅ Muy escalable
 - ✅ Comunidad y documentación excelentes
 - ✅ Actualización constantes
-
----
 
 ## ¿Dónde se usa?
 - <img src="https://cdn.simpleicons.org/instagram" width="20"/> Instagram
@@ -133,9 +115,5 @@ WHERE atributos->>'marca' = 'Dell';
 - <img src="https://cdn.simpleicons.org/discord" width="20"/> Discord
 - y muchas más...
 
---- 
-
 ## En resumen
 PostgreSQL es una base de datos potente, flexible y de código abierto que te brinda seguridad, escalabilidad y características avanzadas para construir aplicaciones modernas y de misión crítica.
-
----

@@ -5,8 +5,6 @@ Los modelos de inteligencia artificial pueden diseñarse para resolver diferente
 Aunque existen muchas arquitecturas de IA, en este apunte estudiaremos ocho modelos o enfoques importantes: LLM, LCM, LAM, MoE, VLM, SLM, MLM y SAM.
 </p>
 
----
-
 ## Model Types
 
 | Model | Full Name              | Main Purpose                      |
@@ -19,8 +17,6 @@ Aunque existen muchas arquitecturas de IA, en este apunte estudiaremos ocho mode
 | SLM   | Small Language Model   | Lightweight language processing   |
 | MLM   | Masked Language Model  | Predict masked tokens             |
 | SAM   | Segment Anything Model | Image segmentation                |
-
----
 
 ## LLM — Large Language Model (Modelo de Lenguaje de Gran Escala)
 - **¿Qué es?**
@@ -64,8 +60,6 @@ Aunque existen muchas arquitecturas de IA, en este apunte estudiaremos ocho mode
 <summary><strong>Concepto clave</strong></summary>
 Un LLM se especializa principalmente en procesar y generar lenguaje. No significa que pueda ejecutar automáticamente todas las acciones que describe en sus respuestas.
 </details>
-
----
 
 ## LCM — Large Concept Model (Modelo de Conceptos de Gran Escala)
 - **¿Qué es?**
@@ -112,8 +106,6 @@ Un LLM se especializa principalmente en procesar y generar lenguaje. No signific
 <summary><strong>Concepto clave</strong></summary>
 Un LCM busca trabajar con representaciones del significado, no solamente con secuencias de tokens. Es una categoría menos consolidada comercialmente que los LLM y sus implementaciones pueden variar.
 </details>
-
----
 
 ## LAM — Large Action Model (Modelo de Acción de Gran Escala)
 - **¿Qué es?**
@@ -162,8 +154,6 @@ Un LCM busca trabajar con representaciones del significado, no solamente con sec
 Un LAM está orientado a convertir instrucciones en acciones. La ejecución real depende de las herramientas, los permisos y los sistemas a los que tenga acceso.
 </details>
 
----
-
 ## MoE — Mixture of Experts (Mezcla de Expertos)
 - **¿Qué es?**
     MoE es una arquitectura de redes neuronales que utiliza varios componentes especializados, conocidos como expertos, dentro de un mismo modelo. Un mecanismo denominado router determina qué expertos participan en el procesamiento de una entrada. Su objetivo es aumentar la capacidad del modelo sin tener que activar necesariamente todos sus parámetros para cada entrada.
@@ -211,8 +201,6 @@ Esta analogía ilustra la idea general; los expertos de un MoE real no necesaria
 MoE no es necesariamente un tipo de tarea, sino una arquitectura que combina múltiples expertos mediante un mecanismo de selección.
 </details>
 
----
-
 ## VLM — Vision-Language Model (Modelo de Visión y Lenguaje)
 - **¿Qué es?**
     Un VLM es un modelo de inteligencia artificial capaz de procesar información visual y relacionarla con el lenguaje natural. Puede analizar fotografías, interpretar gráficos, describir imágenes y responder preguntas sobre su contenido.
@@ -257,8 +245,6 @@ MoE no es necesariamente un tipo de tarea, sino una arquitectura que combina mú
 <summary><strong>Concepto clave</strong></summary>
 Un VLM conecta información visual con lenguaje para interpretar imágenes y responder preguntas sobre ellas.
 </details>
-
----
 
 ## SLM — Small Language Model (Modelo de Lenguaje Pequeño)
 - **¿Qué es?**
@@ -305,8 +291,6 @@ Un VLM conecta información visual con lenguaje para interpretar imágenes y res
 <summary><strong>Concepto clave</strong></summary>
 Un SLM prioriza un equilibrio entre capacidad y eficiencia. Un modelo pequeño no es necesariamente inferior en todas las tareas: puede funcionar muy bien cuando está especializado.
 </details>
-
----
 
 ## MLM — Masked Language Model (Modelo de Lenguaje Enmascarado)
 - **¿Qué es?**
@@ -355,8 +339,6 @@ Un SLM prioriza un equilibrio entre capacidad y eficiencia. Un modelo pequeño n
 Un MLM aprende a predecir tokens ocultos utilizando el contexto de ambos lados. BERT es uno de sus ejemplos más conocidos.
 </details>
 
----
-
 ## SAM — Segment Anything Model (Modelo de Segmentación de Cualquier Elemento)
 - **¿Qué es?**
     SAM es un modelo de visión artificial desarrollado por Meta para segmentar objetos o regiones dentro de una imagen. La segmentación consiste en identificar qué píxeles pertenecen a un objeto o región determinada, en lugar de limitarse a clasificar la imagen completa. SAM permite orientar la segmentación mediante indicaciones, como puntos, cuadros delimitadores o máscaras, dependiendo de la versión.
@@ -404,8 +386,6 @@ Un MLM aprende a predecir tokens ocultos utilizando el contexto de ambos lados. 
 SAM se especializa en la segmentación visual: identifica qué píxeles pertenecen a una región u objeto determinado.
 </details>
 
----
-
 ## ¿Cómo se relacionan con el desarrollo de software?
 | Proyecto                           | Modelo o enfoque útil                                             | Ejemplo de uso                                              |
 | :---:                              | :---:                                                             | :---:                                                       |
@@ -421,8 +401,6 @@ SAM se especializa en la segmentación visual: identifica qué píxeles pertenec
 > [!IMPORTANT]
 > Estas son aplicaciones posibles, no correspondencias exclusivas. Un mismo proyecto puede combinar varios modelos y técnicas.
 
----
-
 ## Diferencias importantes
 Para comprender mejor sus diferencias, conviene recordar que no todos estos modelos pertenecen a la misma categoría conceptual:
 - **LLM** y **SLM:** Se distinguen principalmente por el tamaño y los recursos necesarios, aunque no existe un límite universal que separe ambas categorías.
@@ -430,8 +408,6 @@ Para comprender mejor sus diferencias, conviene recordar que no todos estos mode
 - **LAM:** Se centra en la ejecución de acciones, no solamente en producir respuestas.
 - **MoE:** Es una arquitectura que puede utilizarse dentro de modelos de lenguaje y otros sistemas.
 - **VLM** y **SAM:** Trabajan con información visual, pero tienen objetivos diferentes: relacionar imágenes con lenguaje y segmentar regiones, respectivamente.
-
----
 
 ## En resumen
 <p align="justify">

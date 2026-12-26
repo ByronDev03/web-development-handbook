@@ -4,8 +4,6 @@
 Permite conectarte y administrar servidores remotos mediante una conexión cifrada.
 </p>
 
----
-
 ## ¿Qué es?
 SSH (Secure Shell) es un protocolo de red que permite conectarse a un servidro remoto de forma segura. <br>
 Cifra toda la comunicación para proteger credenciales, comandos y datos.
@@ -13,8 +11,6 @@ Cifra toda la comunicación para proteger credenciales, comandos y datos.
 - **Seguro:** Cifra la conexión y protege contra la interceptación de datos.
 - **Remoto:** Accede y administra servidores desde cualquier lugar.
 - **Versátil:** Útil para administración, automatización y DevOps.
-
----
 
 ## ¿Cómo funciona?
 <div align="center">
@@ -32,8 +28,6 @@ Cifra toda la comunicación para proteger credenciales, comandos y datos.
   <img src="/imgs/ssh-diagram2.avif" width="600" alt="Funcionamiento de SSH" />
 </div>
 
----
-
 ## Autenticación
 - **Contraseña:** El método más común. Menos seguro si la contraseña es débil.
 <div align="center">
@@ -47,8 +41,6 @@ Cifra toda la comunicación para proteger credenciales, comandos y datos.
 
 > [!NOTE]
 > Usar llaves SSH para mayor seguridad y automatización.
-
----
 
 ## Comandos básicos
 ```Bash
@@ -68,8 +60,6 @@ scp archivo.txt usuario@servidor:/ruta/
 scp -r carpeta/ usuario@servidor:/ruta/
 ```
 
----
-
 ## Ejemplo de conexión
 ```Bash
 ssh usuario@192.168.1.10
@@ -88,16 +78,12 @@ usuario@192.168.1.10's password:
 > **¡Conexión establecida!**
 > Ahora ya se puede ejecutar comandos en el servidor.
 
----
-
 ## Casos de uso
 - Administración de servidores Linux
 - Despliegue de aplicaciones (DevOps)
 - Transferencia segura de archivos
 - Acceso a bases de datos seguras remotas
 - Automatización con scripts
-
----
 
 ## Puerto por defecto
 <div align="center">
@@ -107,14 +93,10 @@ usuario@192.168.1.10's password:
 > [!NOTE]
 > Se puede cambiar en el servidor editando */etc/ssh/ssh_config* (Puerto recomendado: 2222)
 
----
-
 ## Flujo de una conexión SSH
 <div align="center">
   <img src="/imgs/ssh-diagram5.avif" width="600" alt="Flujo de una conexión SSH" />
 </div>
-
----
 
 ## En resumen
 - SSH = Secure Shell

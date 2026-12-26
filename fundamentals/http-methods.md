@@ -1,11 +1,8 @@
 <h1 align="center">MÉTODOS DE PETICIÓN HTTP</h1>
 
----
-
 ## ¿Qué son?
 Tambien llamados *"verbos HTTP"* son acciones que indican que operación se requiere realizar sobre un recurso en un servidor (una página, un archivo, un dato en una API, etc).
 
----
 ## Métodos HTTP principales
 1. **GET:** Solicita datos de un recurso. No modifica nada.
     - **Ejemplo:** Enviar a *https://api.ejemplo.com/users* para obtener la lista de usuarios.
@@ -26,7 +23,6 @@ Tambien llamados *"verbos HTTP"* son acciones que indican que operación se requ
 9. **CONNECT:** Establece un túnel con el servidor (usado para HTTPS).
     - **Ejemplo:** Navegar seguro a través de un proxy.
 
----
 ## En resumen:
 - **GET:** Leer 
 - **POST** Crear

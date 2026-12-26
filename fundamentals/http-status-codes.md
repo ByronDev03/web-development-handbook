@@ -1,18 +1,14 @@
 <h1 align="center">CÓDIGOS DE ESTADO HTTP</h1>
 
----
-
 ## ¿Qué son?
 Son respuestas de tres digitos que un servidor devuelve a un cliente (como puede ser un navegador web) para indicar si una solicitud ha sido procesada exitosamente, si hay un error o si se necesita más información. Se dividen en 5 clases principales.
 
----
 ## 1xx - Informativos
 El servidor recibió la petición y sigue procesandola.
 - **100 Continue:** El servidor recibió la petición, sigue el proceso.
 - **101 Switching:** El servidor cambia a otro protocolo (ej. WebSocket).
 - **102 Processing:** La petición esta en proceso (usado en WebDAV). 
 - **103 Early Hints:** El servidor envía cabeceras preliminares antes de la respuesta final.
----
 
 ## 2xx - Éxito
 La petición fue recibida, entendida y procesada correctamente.
@@ -26,7 +22,6 @@ La petición fue recibida, entendida y procesada correctamente.
 - **207 Multi-Status (WebDAV):** Respuesta con múltiples códigos para diferentes recursos.  
 - **208 Already Reported (WebDAV):** Los recursos ya fueron reportados anteriormente.
 - **226 IM Used (HTTP Delta encoding):** La petición fue exitosa y se aplicó el Delta Encoding.
----
 
 ## 3xx - Redirecciones
 El cliente debe realizar otra acción para completar la petición.
@@ -39,7 +34,6 @@ El cliente debe realizar otra acción para completar la petición.
 - **306 Switch Proxy:** Reservado no se usa actualmente.
 - **307 Temporary Redirect:** Redirección temporal manteniendo el método HTTP.
 - **308 Permanent Redirect:** Redirección permanente manteniendo el método HTTP.
----
 
 ## 4xx - Errores del cliente
 Indican que el cliente hizo algo mal en la petición.
@@ -72,7 +66,6 @@ Indican que el cliente hizo algo mal en la petición.
 - **429 Too Many Requests:** El cliente envió demasiadas peticiones en poco tiempo.                                  
 - **431 Request Header Fields Too Large:** Los encabezados de la petición son demasiado grandes.                                   
 - **451 Unavailable For Legal Reasons:** El recurso no está disponible por motivos legales.                         
----
 
 ## 5xx - Errores del servidor
 El problema esta del lado del servidor.

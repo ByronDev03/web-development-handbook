@@ -1,10 +1,6 @@
 <h1 align="center">¿QUÉ ES PHP?</h1>
 
----
-
 **PHP (Hypertext Preprocessor)** es un lenguaje de programación del lado del servidor, diseñado para el desarrollo web dinámico. Se ejecuta en el servidor y genera HTML que se envía al navegador.
-
----
 
 ## Ventajas de PHP
 - ✅ Software libre y de código abierto.
@@ -13,8 +9,6 @@
 - ✅ Funciona en la mayoría de servidores (Windows, Linux y Mac).
 - ✅ Ideal para el desarrollo web dinámico.
 
----
-
 ## 1. ¿Para qué sirve?
 - Desarrollo de sitios web dinámicos.
 - Procesamiento de formularios.
@@ -22,14 +16,10 @@
 - Sistemas de autenticación.
 - Tiendas en línea, blogs, CMS y mucho más.
 
----
-
 ## 2. ¿Cómo funciona?
 <div align="center">
   <img src="/imgs/php1.avif" width="600" alt="¿Cómo funciona PHP?" />
 </div>
-
----
 
 ## 3. Sintaxis básica
 Todo el código PHP va entre las etiquetas `<?php ?>`.
@@ -45,8 +35,6 @@ echo $numero + 5;  // Imprime: 15
 ?>
 ```
 
----
-
 ## 4. Variables en PHP
 Las variables empiezan con `$`.
 ```php
@@ -59,8 +47,6 @@ $activo = true;  // Booleano
 ```
 
 PHP es un lenguaje de **tipado dinámico**.
-
----
 
 ## 5. Estructuras de control
 - **Condicionales**
@@ -89,8 +75,6 @@ PHP es un lenguaje de **tipado dinámico**.
     ?>
     ```
 
----
-
 ## 6. Funciones
 Las funciones permiten reutilizar código.
 ```php
@@ -103,8 +87,6 @@ echo saludar("Carlos");
 ?>
 ```
 
----
-
 ## 7. Arrays (arreglos)
 Almacenan múltiples valores en una sola variable.
 ```php
@@ -116,8 +98,6 @@ foreach ($frutas as $fruta) {
 }
 ?>
 ```
-
----
 
 ## 8. Conexión a base de datos (MySQL)
 PHP se integra fácilmente con bases de datos.
@@ -134,8 +114,6 @@ while ($fila = $resultado->fetch_assoc()) {
 }
 ?>
 ```
-
----
 
 ## 9. Formularios en PHP
 Procesar datos de formularios.
@@ -157,8 +135,6 @@ Procesar datos de formularios.
     ?>
     ```
 
----
-
 ## 10. Integración con HTML
 Se puede mezclar PHP y HTML fácilmente.
 ```php
@@ -174,8 +150,6 @@ Se puede mezclar PHP y HTML fácilmente.
 </body>
 </html>
 ```
-
----
 
 ## Ejemplo completo
 ```php
@@ -203,8 +177,6 @@ $tareas = ["Aprender PHP", "Hacer ejercicio", "Leer un libro"];
 <div align="center">
   <img src="/imgs/php2.avif" width="250" alt="Ejemplo PHP"/>
 </div>
-
----
 
 ## Frameworks populares
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" width="28"/> Laravel
