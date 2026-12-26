@@ -4,8 +4,6 @@
 A structured collection of web development concepts, notes, and practical knowledge.
 </p>
 
----
-
 # 📖 Table of Contents
 
 ## 🌐 Fundamentals  
@@ -17,8 +15,6 @@ A structured collection of web development concepts, notes, and practical knowle
 - 🔄 [CORS](fundamentals/cors.md) 
 - <img src="https://cdn.simpleicons.org/json/ffffff" width="16"/> [JSON](fundamentals/json.md) 
 - 📓[Tech Acronyms](fundamentals/tech-acronyms.md) 
-
----
 
 ## ⚙️ Backend  
 ![Backend](https://img.shields.io/badge/Backend-000000?logo=nodedotjs&logoColor=white)
@@ -36,8 +32,6 @@ A structured collection of web development concepts, notes, and practical knowle
     - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="16"/> [PostgreSQL](backend/postgresql.md)
     - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="16"/> [MongoDB](backend/mongodb.md)
     - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="20"/> [Redis](backend/redis.md)
-  
----
 
 ## 🎨 Frontend  
 ![Frontend](https://img.shields.io/badge/Frontend-DD0031?logo=html5&logoColor=white)
@@ -49,16 +43,12 @@ A structured collection of web development concepts, notes, and practical knowle
     - 🌳 [Virtual DOM](frontend/virtual-dom.md)
     - 🔄 [Estados](frontend/estados-react.md)
     - 🖥️ [Renderizado](frontend/renderizado-react.md)
-          
----
 
 ## 🧠 Software Engineering
 ![Software Engineering](https://img.shields.io/badge/Software%20Engineering-8E44AD?logoColor=white)
 
 - 🎨 [Design Patterns](https://refactoring.guru/es/design-patterns) — Tutorial
 - 🧪 [Unit Testing](software-engineering/unit-testing.md)
-
----
 
 ## 🔎 Marketing  
 ![Marketing](https://img.shields.io/badge/Marketing-FFB400?logo=googleads&logoColor=white)
@@ -67,22 +57,16 @@ A structured collection of web development concepts, notes, and practical knowle
 - <img src="https://cdn.simpleicons.org/googleads" width="16"/> [SEM](marketing/sem.md)
 - 🤖 [robots.txt](marketing/robotstxt.md)
 
----
-
 ## 💼 Business
 ![Business](https://img.shields.io/badge/Business-795548?logo=sap&logoColor=white)
 
 - 🏢 [CRM & ERP](business/CRM&ERP.md)
-
----
 
 ## 📊 Methodologies  
 ![Methodologies](https://img.shields.io/badge/Methodologies-009688?logoColor=white)
 
 - 🏃 [SCRUM](methodologies/scrum.md)
 - <img src="https://cdn.simpleicons.org/trello" width="16"/> [KANBAN](methodologies/kanban.md)   
-          
----
 
 ## 🚀 DevOps
 ![DevOps](https://img.shields.io/badge/DevOps-2496ED?logo=docker&logoColor=white)
@@ -92,16 +76,12 @@ A structured collection of web development concepts, notes, and practical knowle
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" width="16"/> [Amazon EC2](devops/amazonec2.md)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="16"/> [Nginx](devops/nginx.md)
 
----
-
 ## 🤖 Artificial Intelligence
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-7C3AED?logo=openai&logoColor=white)
 
 - 💻 [AI-Assisted Development](artificial_intelligence/ai-assisted_development.md)
 - 🧠 [Specialized AI Models](artificial_intelligence/specialized-ai-models.md)
 - 💬 [Prompt](artificial_intelligence/prompt.md)
-
----
 
 ## 🧰 Tools  
 ![Tools](https://img.shields.io/badge/Tools-4CAF50?logo=github&logoColor=white)
@@ -116,8 +96,6 @@ A structured collection of web development concepts, notes, and practical knowle
 - <img src="https://cdn.simpleicons.org/github/ffffff" width="16"/> [SSH Setup for GitHub (Windows)](tools/ssh-setup-github-windows.md)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" width="16"/> [SSH Remote Connection (AWS)](tools/ssh-aws-connection.md)    
 
----
-
 ## 🎯 Interview Preparation  
 ![Interview](https://img.shields.io/badge/Interview-6A1B9A?logo=readthedocs&logoColor=white)
 
@@ -128,13 +106,9 @@ A structured collection of web development concepts, notes, and practical knowle
 - <img src="https://cdn.simpleicons.org/docker" width="16"/> [Docker Interview Questions](interview/docker-interview.md)
 - 👨🏻‍💻 [Web Development Questions](interview/web-development-questions.md)
 
----
-
 ## ⭐ About
 
 This repository contains structured notes, concepts, tutorials, and more that I have learned and documented throughout my journey as a developer.
-
----
 
 ## 👨🏻‍💻 Author
 *Created by ByronDev03*
